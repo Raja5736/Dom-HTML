@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>DOM</title>
+  <style>
+    .alert {
+      background-color: green;
+      color: blue;
+      font-size:60px;
+    }
+  </style>
+</head>
+
+<body>
+ <h1 id="head1">My name is Raja</h1>
+
+ <script>
+    /* Step One:- Creating a div and adding it to the document*/
+    let div = document.createElement('div');
+    div.id = "para1";
+    div.className = "alert";
+    div.innerHTML = "<p>Creating a division paragraph with script</p>";
+    document.body.append(div);
+
+
+    document.getElementById("head1").innerHTML="My name is Ibrahim";
+ </script>
+
+  
+</body>
+
+</html>
